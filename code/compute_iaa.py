@@ -16,7 +16,17 @@ import argparse
 import math
 from collections import defaultdict
 from PIL import Image, ImageDraw
-from sklearn.metrics import cohen_kappa_score
+try:
+    from sklearn.metrics import cohen_kappa_score
+except ImportError:  # self-computed fallback: kappa = (po - pe) / (1 - pe)
+    from collections import Counter
+
+    def cohen_kappa_score(y1: list[str], y2: list[str]) -> float:
+        n = len(y1)
+        po = sum(a == b for a, b in zip(y1, y2)) / n
+        c1, c2 = Counter(y1), Counter(y2)
+        pe = sum(c1[k] * c2[k] for k in set(c1) | set(c2)) / (n * n)
+        return 1.0 if pe == 1 else (po - pe) / (1 - pe)
 from cvat_parser import Shape, VideoAnnotation, parse_cvat_xml
 
 
@@ -110,6 +120,7 @@ def compute_iaa(
     ann2: VideoAnnotation,
     iou_thresh: float = 0.5,
     poly_match_px: float = 20.0,
+    keep_pairs: bool = False,
 ) -> dict:
     all_frames = sorted(set(ann1.frames.keys()) | set(ann2.frames.keys()))
 
@@ -211,7 +222,7 @@ def compute_iaa(
             if hist[k][1] != hist[k - 1][1]:
                 id_switches += 1
 
-    return {
+    res = {
         "overall": {"tp": tot_tp, "fp": tot_fp, "fn": tot_fn, "precision": ov_p, "recall": ov_r, "f1": ov_f1},
         "per_class": per_class,
         "polyline_mean_px": sum(poly_dists) / len(poly_dists) if poly_dists else None,
@@ -221,6 +232,10 @@ def compute_iaa(
         "flicker_ann1": count_flicker(ann1),
         "flicker_ann2": count_flicker(ann2),
     }
+    if keep_pairs:
+        res["attr_pairs"] = {k: (list(v[0]), list(v[1])) for k, v in attr_pairs.items()}
+        res["polyline_dists"] = poly_dists
+    return res
 
 
 def main() -> None:

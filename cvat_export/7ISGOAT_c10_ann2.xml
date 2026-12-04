@@ -1,0 +1,423 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>7ISGOAT_c10_ann2</name>
+      <size>20</size>
+      <mode>interpolation</mode>
+    </task>
+  </meta>
+  <track id="0" label="drivable" source="manual">
+    <polygon frame="0" outside="0" occluded="0" keyframe="1" points="0.0,560.0;380.0,500.0;540.0,500.0;560.0,560.0;700.0,560.0;760.0,620.0;760.0,720.0;0.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="1" outside="0" occluded="0" keyframe="0" points="20.0,571.1;382.2,506.7;526.7,498.9;556.7,552.2;685.6,560.0;746.7,620.0;748.9,720.0;27.8,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="2" outside="0" occluded="0" keyframe="0" points="40.0,582.2;384.4,513.3;513.3,497.8;553.3,544.4;671.1,560.0;733.3,620.0;737.8,720.0;55.6,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="3" outside="0" occluded="0" keyframe="0" points="60.0,593.3;386.7,520.0;500.0,496.7;550.0,536.7;656.7,560.0;720.0,620.0;726.7,720.0;83.3,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="4" outside="0" occluded="0" keyframe="0" points="80.0,604.4;388.9,526.7;486.7,495.6;546.7,528.9;642.2,560.0;706.7,620.0;715.6,720.0;111.1,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="5" outside="0" occluded="0" keyframe="0" points="100.0,615.6;391.1,533.3;473.3,494.4;543.3,521.1;627.8,560.0;693.3,620.0;704.4,720.0;138.9,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="6" outside="0" occluded="0" keyframe="0" points="120.0,626.7;393.3,540.0;460.0,493.3;540.0,513.3;613.3,560.0;680.0,620.0;693.3,720.0;166.7,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="7" outside="0" occluded="0" keyframe="0" points="140.0,637.8;395.6,546.7;446.7,492.2;536.7,505.6;598.9,560.0;666.7,620.0;682.2,720.0;194.4,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="8" outside="0" occluded="0" keyframe="0" points="160.0,648.9;397.8,553.3;433.3,491.1;533.3,497.8;584.4,560.0;653.3,620.0;671.1,720.0;222.2,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="9" outside="0" occluded="0" keyframe="1" points="180.0,660.0;400.0,560.0;420.0,490.0;530.0,490.0;570.0,560.0;640.0,620.0;660.0,720.0;250.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="10" outside="0" occluded="0" keyframe="0" points="174.0,654.0;395.0,555.0;430.0,491.0;536.0,495.0;574.0,564.0;640.0,625.0;664.0,720.0;237.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="11" outside="0" occluded="0" keyframe="0" points="168.0,648.0;390.0,550.0;440.0,492.0;542.0,500.0;578.0,568.0;640.0,630.0;668.0,720.0;224.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="12" outside="0" occluded="0" keyframe="0" points="162.0,642.0;385.0,545.0;450.0,493.0;548.0,505.0;582.0,572.0;640.0,635.0;672.0,720.0;211.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="13" outside="0" occluded="0" keyframe="0" points="156.0,636.0;380.0,540.0;460.0,494.0;554.0,510.0;586.0,576.0;640.0,640.0;676.0,720.0;198.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="14" outside="0" occluded="0" keyframe="0" points="150.0,630.0;375.0,535.0;470.0,495.0;560.0,515.0;590.0,580.0;640.0,645.0;680.0,720.0;185.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="15" outside="0" occluded="0" keyframe="0" points="144.0,624.0;370.0,530.0;480.0,496.0;566.0,520.0;594.0,584.0;640.0,650.0;684.0,720.0;172.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="16" outside="0" occluded="0" keyframe="0" points="138.0,618.0;365.0,525.0;490.0,497.0;572.0,525.0;598.0,588.0;640.0,655.0;688.0,720.0;159.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="17" outside="0" occluded="0" keyframe="0" points="132.0,612.0;360.0,520.0;500.0,498.0;578.0,530.0;602.0,592.0;640.0,660.0;692.0,720.0;146.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="18" outside="0" occluded="0" keyframe="0" points="126.0,606.0;355.0,515.0;510.0,499.0;584.0,535.0;606.0,596.0;640.0,665.0;696.0,720.0;133.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="19" outside="0" occluded="0" keyframe="1" points="120.0,600.0;350.0,510.0;520.0,500.0;590.0,540.0;610.0,600.0;640.0,670.0;700.0,720.0;120.0,720.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+  </track>
+  <track id="1" label="lane" source="manual">
+    <polyline frame="0" outside="0" occluded="0" keyframe="1" points="472.0,718.0;506.0,642.0;543.0,562.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="1" outside="0" occluded="0" keyframe="0" points="474.9,718.3;508.3,641.7;544.9,561.7">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="2" outside="0" occluded="0" keyframe="0" points="477.7,718.6;510.6,641.4;546.7,561.4">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="3" outside="0" occluded="0" keyframe="0" points="480.6,718.9;512.9,641.1;548.6,561.1">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="4" outside="0" occluded="0" keyframe="0" points="483.4,719.1;515.1,640.9;550.4,560.9">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="5" outside="0" occluded="0" keyframe="0" points="486.3,719.4;517.4,640.6;552.3,560.6">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="6" outside="0" occluded="0" keyframe="0" points="489.1,719.7;519.7,640.3;554.1,560.3">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="7" outside="0" occluded="0" keyframe="1" points="492.0,720.0;522.0,640.0;556.0,560.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="8" outside="0" occluded="0" keyframe="0" points="495.3,717.1;524.6,638.6;557.7,560.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="9" outside="0" occluded="0" keyframe="0" points="498.6,714.3;527.1,637.1;559.4,560.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="10" outside="0" occluded="0" keyframe="0" points="501.9,711.4;529.7,635.7;561.1,560.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="11" outside="0" occluded="0" keyframe="0" points="505.1,708.6;532.3,634.3;562.9,560.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="12" outside="0" occluded="0" keyframe="0" points="508.4,705.7;534.9,632.9;564.6,560.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="13" outside="0" occluded="0" keyframe="0" points="511.7,702.9;537.4,631.4;566.3,560.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="14" outside="0" occluded="0" keyframe="1" points="515.0,700.0;540.0,630.0;568.0,560.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="15" outside="0" occluded="0" keyframe="0" points="520.4,681.2;544.2,615.6;570.2,552.4">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="16" outside="0" occluded="0" keyframe="0" points="525.8,662.4;548.4,601.2;572.4,544.8">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="17" outside="0" occluded="0" keyframe="0" points="531.2,643.6;552.6,586.8;574.6,537.2">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="18" outside="0" occluded="0" keyframe="0" points="536.6,624.8;556.8,572.4;576.8,529.6">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="19" outside="0" occluded="0" keyframe="1" points="542.0,606.0;561.0,558.0;579.0,522.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+  </track>
+  <track id="2" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="805.0" ytl="307.0" xbr="826.0" ybr="322.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="0" xtl="808.3" ytl="305.3" xbr="829.6" ybr="320.2">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="0" xtl="811.7" ytl="303.7" xbr="833.1" ybr="318.4">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="0" xtl="815.0" ytl="302.0" xbr="836.7" ybr="316.7">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="0" xtl="818.3" ytl="300.3" xbr="840.2" ybr="314.9">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="0" xtl="821.7" ytl="298.7" xbr="843.8" ybr="313.1">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="0" xtl="825.0" ytl="297.0" xbr="847.3" ybr="311.3">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="0" xtl="828.3" ytl="295.3" xbr="850.9" ybr="309.6">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="0" xtl="831.7" ytl="293.7" xbr="854.4" ybr="307.8">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="835.0" ytl="292.0" xbr="858.0" ybr="306.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="0" xtl="835.8" ytl="289.5" xbr="861.4" ybr="303.8">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="0" xtl="836.6" ytl="287.0" xbr="864.8" ybr="301.6">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="0" xtl="837.4" ytl="284.5" xbr="868.2" ybr="299.4">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="0" xtl="838.2" ytl="282.0" xbr="871.6" ybr="297.2">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="0" xtl="839.0" ytl="279.5" xbr="875.0" ybr="295.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="0" xtl="839.8" ytl="277.0" xbr="878.4" ybr="292.8">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="0" xtl="840.6" ytl="274.5" xbr="881.8" ybr="290.6">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="0" xtl="841.4" ytl="272.0" xbr="885.2" ybr="288.4">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="0" xtl="842.2" ytl="269.5" xbr="888.6" ybr="286.2">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="843.0" ytl="267.0" xbr="892.0" ybr="284.0">
+      <attribute name="color">green</attribute>
+    </box>
+  </track>
+  <track id="3" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="875.0" ytl="307.0" xbr="900.0" ybr="322.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="0" xtl="878.9" ytl="305.3" xbr="904.4" ybr="320.2">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="0" xtl="882.8" ytl="303.7" xbr="908.9" ybr="318.4">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="0" xtl="886.7" ytl="302.0" xbr="913.3" ybr="316.7">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="0" xtl="890.6" ytl="300.3" xbr="917.8" ybr="314.9">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="0" xtl="894.4" ytl="298.7" xbr="922.2" ybr="313.1">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="0" xtl="898.3" ytl="297.0" xbr="926.7" ybr="311.3">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="0" xtl="902.2" ytl="295.3" xbr="931.1" ybr="309.6">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="0" xtl="906.1" ytl="293.7" xbr="935.6" ybr="307.8">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="910.0" ytl="292.0" xbr="940.0" ybr="306.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="0" xtl="914.5" ytl="289.5" xbr="946.0" ybr="303.8">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="0" xtl="919.0" ytl="287.0" xbr="952.0" ybr="301.6">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="0" xtl="923.5" ytl="284.5" xbr="958.0" ybr="299.4">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="0" xtl="928.0" ytl="282.0" xbr="964.0" ybr="297.2">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="0" xtl="932.5" ytl="279.5" xbr="970.0" ybr="295.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="0" xtl="937.0" ytl="277.0" xbr="976.0" ybr="292.8">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="0" xtl="941.5" ytl="274.5" xbr="982.0" ybr="290.6">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="0" xtl="946.0" ytl="272.0" xbr="988.0" ybr="288.4">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="0" xtl="950.5" ytl="269.5" xbr="994.0" ybr="286.2">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="955.0" ytl="267.0" xbr="1000.0" ybr="284.0">
+      <attribute name="color">green</attribute>
+    </box>
+  </track>
+  <track id="4" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="408.0" ytl="372.0" xbr="432.0" ybr="418.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="0" xtl="406.4" ytl="371.6" xbr="430.0" ybr="417.6">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="0" xtl="404.9" ytl="371.1" xbr="428.0" ybr="417.1">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="0" xtl="403.3" ytl="370.7" xbr="426.0" ybr="416.7">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="0" xtl="401.8" ytl="370.2" xbr="424.0" ybr="416.2">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="0" xtl="400.2" ytl="369.8" xbr="422.0" ybr="415.8">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="0" xtl="398.7" ytl="369.3" xbr="420.0" ybr="415.3">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="0" xtl="397.1" ytl="368.9" xbr="418.0" ybr="414.9">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="0" xtl="395.6" ytl="368.4" xbr="416.0" ybr="414.4">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="394.0" ytl="368.0" xbr="414.0" ybr="414.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="0" xtl="391.6" ytl="367.4" xbr="411.8" ybr="411.8">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="0" xtl="389.2" ytl="366.8" xbr="409.6" ybr="409.6">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="0" xtl="386.8" ytl="366.2" xbr="407.4" ybr="407.4">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="0" xtl="384.4" ytl="365.6" xbr="405.2" ybr="405.2">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="0" xtl="382.0" ytl="365.0" xbr="403.0" ybr="403.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="0" xtl="379.6" ytl="364.4" xbr="400.8" ybr="400.8">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="0" xtl="377.2" ytl="363.8" xbr="398.6" ybr="398.6">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="0" xtl="374.8" ytl="363.2" xbr="396.4" ybr="396.4">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="0" xtl="372.4" ytl="362.6" xbr="394.2" ybr="394.2">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="370.0" ytl="362.0" xbr="392.0" ybr="392.0">
+      <attribute name="color">green</attribute>
+    </box>
+  </track>
+  <track id="5" label="traffic_light" source="manual">
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="48.0" ytl="276.0" xbr="72.0" ybr="304.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="0" xtl="38.5" ytl="274.0" xbr="63.0" ybr="302.5">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="0" xtl="29.0" ytl="272.0" xbr="54.0" ybr="301.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="0" xtl="19.5" ytl="270.0" xbr="45.0" ybr="299.5">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="10.0" ytl="268.0" xbr="36.0" ybr="298.0">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="12" outside="1" occluded="0" keyframe="1" xtl="10.0" ytl="268.0" xbr="36.0" ybr="298.0">
+      <attribute name="color">green</attribute>
+    </box>
+  </track>
+  <track id="6" label="traffic_sign" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="538.0" ytl="326.0" xbr="557.0" ybr="345.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="0" xtl="537.1" ytl="324.9" xbr="556.2" ybr="344.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="0" xtl="536.2" ytl="323.8" xbr="555.4" ybr="343.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="0" xtl="535.3" ytl="322.7" xbr="554.7" ybr="342.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="0" xtl="534.4" ytl="321.6" xbr="553.9" ybr="341.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="0" xtl="533.6" ytl="320.4" xbr="553.1" ybr="340.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="0" xtl="532.7" ytl="319.3" xbr="552.3" ybr="339.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="0" xtl="531.8" ytl="318.2" xbr="551.6" ybr="338.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="0" xtl="530.9" ytl="317.1" xbr="550.8" ybr="337.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="530.0" ytl="316.0" xbr="550.0" ybr="336.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="0" xtl="528.9" ytl="314.8" xbr="549.1" ybr="335.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="0" xtl="527.8" ytl="313.6" xbr="548.2" ybr="334.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="0" xtl="526.7" ytl="312.4" xbr="547.3" ybr="333.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="0" xtl="525.6" ytl="311.2" xbr="546.4" ybr="332.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="0" xtl="524.5" ytl="310.0" xbr="545.5" ybr="331.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="0" xtl="523.4" ytl="308.8" xbr="544.6" ybr="330.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="0" xtl="522.3" ytl="307.6" xbr="543.7" ybr="329.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="0" xtl="521.2" ytl="306.4" xbr="542.8" ybr="328.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="0" xtl="520.1" ytl="305.2" xbr="541.9" ybr="327.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="519.0" ytl="304.0" xbr="541.0" ybr="326.0">
+      <attribute name="group">cam</attribute>
+    </box>
+  </track>
+</annotations>
