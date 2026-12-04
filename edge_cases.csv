@@ -1,6 +1,6 @@
 case_id,clip_id,frame_range,description,ann1_label,ann2_label,disagreement_type,cr_id,resolution
-EC-01,c01,f01-f20,[Mo ta ca kho 1],,,B,CR-7ISGOAT-01,
-EC-02,c01,f05-f12,[Mo ta ca kho 2],,,B,CR-7ISGOAT-02,
-EC-03,c02,f08-f15,[Mo ta ca kho 3],,,C,CR-7ISGOAT-03,
-EC-04,c02,f01-f10,[Mo ta ca kho 4],,,A,,Sua theo guideline v0
-EC-05,c03,f10-f14,[Mo ta ca kho 5 - loi du lieu neu co],,,D,,Ghi vao sources.csv note + vung khong gan
+EC-01,c10,f00-f19,Den tin hieu treo ngang tren dam cau vuot anh sang tim co 2 cum den xanh gan nhau: gop chung 1 box hay tach 2 box rieng; model pre-label bo sot 100%,,,B,CR-7ISGOAT-01,De xuat tach rieng tung cum den tin hieu theo huong xe chay (khong gop den dem nguoc)
+EC-02,c09,f00-f02,Cum bien bao Viet Nam gan chong tren cung 1 cot goc phai (bien cam + bien chi dan) bi pre-label nhan nham thanh traffic_light: gan 1 box chung hay tach tung bien,,,B,CR-7ISGOAT-02,De xuat gan rieng tung bien bao co kich thuoc >= 12x12 px theo dung nhom QCVN 41
+EC-03,c02,f00-f19,Pho nho ban ngay co ghi-dong va guong xe may che mep duoi khung hinh va vach lan bi mo/khong co: ranh gioi polygon drivable cat o mep ghi-dong hay keo xuong day anh,,,B,CR-7ISGOAT-03,De xuat cat polygon drivable sat mep tren cua vung khong gan (ghi-dong/nap capo)
+EC-04,c05,f00-f19,Dong chu 70mai M800 + ngay gio + toc do + toa do GPS (106.7111 10.8013) in o canh duoi anh: khong gan nhan va bat buoc lam mo khi dua len slide/form,,,D,,Da ghi vao sources.csv note + vung khong gan guideline v0 + dung code/blur_privacy.py (QCD-26)
+EC-05,c03,f00-f19,Nut Like/Subscribe nho (<3% khung hinh) o canh duoi giua video YouTube CC: khong ve nhan de len vung popup,,,D,,Da ghi vao sources.csv note + vung khong gan trong guideline v0

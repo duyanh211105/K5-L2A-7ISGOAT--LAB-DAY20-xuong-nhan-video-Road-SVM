@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>7ISGOAT_c10</name>
+      <size>20</size>
+      <mode>interpolation</mode>
+    </task>
+  </meta>
+  <track id="0" label="drivable">
+    <polygon frame="0" outside="0" occluded="0" keyframe="1" points="777.0,525.0;754.0,507.0;590.0,542.0;481.0,461.0;345.0,511.0;300.0,501.0;254.0,545.0;219.0,503.0;135.0,536.0;107.0,506.0;32.0,518.0;0.0,557.0;0.0,672.0;197.0,719.0;769.0,719.0;735.0,571.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="1" outside="0" occluded="0" keyframe="1" points="747.0,530.0;604.0,522.0;493.0,493.0;466.0,462.0;255.0,544.0;207.0,521.0;124.0,535.0;113.0,508.0;0.0,532.0;0.0,689.0;57.0,691.0;78.0,719.0;763.0,719.0;738.0,701.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="2" outside="0" occluded="0" keyframe="1" points="763.0,719.0;739.0,702.0;726.0,539.0;509.0,504.0;490.0,458.0;443.0,487.0;373.0,488.0;356.0,511.0;289.0,506.0;269.0,536.0;168.0,535.0;95.0,601.0;103.0,634.0;209.0,689.0;207.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="3" outside="0" occluded="0" keyframe="1" points="729.0,541.0;583.0,543.0;539.0,505.0;505.0,504.0;490.0,459.0;445.0,489.0;303.0,512.0;266.0,543.0;144.0,537.0;130.0,669.0;160.0,719.0;742.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="4" outside="0" occluded="0" keyframe="1" points="734.0,541.0;583.0,548.0;537.0,493.0;504.0,492.0;497.0,457.0;444.0,489.0;310.0,511.0;273.0,544.0;226.0,535.0;251.0,569.0;209.0,655.0;244.0,719.0;744.0,719.0;719.0,697.0;733.0,614.0;713.0,557.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="5" outside="0" occluded="0" keyframe="1" points="707.0,554.0;543.0,551.0;544.0,508.0;518.0,500.0;504.0,458.0;449.0,471.0;443.0,489.0;391.0,488.0;370.0,513.0;303.0,504.0;258.0,719.0;377.0,692.0;385.0,719.0;479.0,719.0;468.0,697.0;535.0,695.0;544.0,719.0;704.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="6" outside="0" occluded="0" keyframe="1" points="685.0,555.0;551.0,557.0;507.0,459.0;341.0,513.0;346.0,618.0;293.0,637.0;246.0,614.0;216.0,655.0;140.0,655.0;0.0,719.0;682.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="7" outside="0" occluded="0" keyframe="1" points="662.0,555.0;549.0,554.0;513.0,460.0;457.0,465.0;443.0,489.0;375.0,498.0;382.0,559.0;345.0,608.0;284.0,597.0;126.0,670.0;144.0,719.0;677.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="8" outside="0" occluded="0" keyframe="1" points="654.0,553.0;626.0,540.0;572.0,555.0;550.0,502.0;521.0,496.0;517.0,462.0;450.0,469.0;441.0,489.0;398.0,497.0;411.0,562.0;375.0,591.0;343.0,574.0;262.0,611.0;232.0,650.0;225.0,719.0;647.0,719.0;628.0,701.0;649.0,681.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="9" outside="0" occluded="0" keyframe="1" points="676.0,719.0;639.0,667.0;667.0,596.0;638.0,547.0;567.0,552.0;505.0,461.0;448.0,471.0;480.0,540.0;340.0,621.0;284.0,704.0;245.0,702.0;236.0,664.0;166.0,673.0;185.0,627.0;100.0,577.0;0.0,591.0;42.0,719.0;116.0,719.0;126.0,669.0;150.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="10" outside="0" occluded="0" keyframe="1" points="684.0,716.0;621.0,548.0;588.0,554.0;506.0,464.0;445.0,478.0;433.0,569.0;296.0,631.0;255.0,565.0;220.0,593.0;102.0,563.0;0.0,572.0;0.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="11" outside="0" occluded="0" keyframe="1" points="668.0,718.0;645.0,705.0;662.0,665.0;645.0,620.0;623.0,612.0;614.0,553.0;527.0,487.0;525.0,461.0;452.0,458.0;447.0,549.0;350.0,607.0;319.0,599.0;305.0,551.0;242.0,584.0;279.0,603.0;208.0,662.0;232.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="12" outside="0" occluded="0" keyframe="1" points="824.0,648.0;737.0,558.0;666.0,692.0;611.0,553.0;473.0,461.0;487.0,510.0;457.0,554.0;373.0,588.0;343.0,538.0;316.0,562.0;273.0,538.0;128.0,554.0;107.0,503.0;48.0,522.0;0.0,602.0;0.0,719.0;741.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="13" outside="0" occluded="0" keyframe="1" points="811.0,719.0;760.0,559.0;705.0,588.0;687.0,653.0;664.0,648.0;569.0,497.0;472.0,461.0;479.0,529.0;407.0,574.0;224.0,535.0;235.0,577.0;156.0,544.0;65.0,619.0;67.0,657.0;355.0,696.0;349.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="14" outside="0" occluded="0" keyframe="1" points="883.0,671.0;746.0,551.0;686.0,577.0;702.0,627.0;653.0,659.0;566.0,495.0;424.0,564.0;85.0,502.0;29.0,573.0;98.0,590.0;0.0,599.0;0.0,719.0;853.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="15" outside="0" occluded="0" keyframe="1" points="864.0,718.0;841.0,709.0;852.0,652.0;763.0,571.0;724.0,571.0;717.0,624.0;641.0,625.0;569.0,494.0;443.0,555.0;237.0,516.0;91.0,549.0;118.0,522.0;64.0,517.0;0.0,593.0;0.0,719.0;651.0,719.0;673.0,688.0;701.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="16" outside="0" occluded="0" keyframe="1" points="1120.0,714.0;885.0,679.0;756.0,550.0;631.0,576.0;571.0,483.0;289.0,545.0;273.0,485.0;185.0,539.0;92.0,549.0;111.0,520.0;71.0,518.0;0.0,586.0;0.0,719.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="17" outside="0" occluded="0" keyframe="1" points="0.0,588.0;0.0,719.0;1142.0,719.0;984.0,648.0;945.0,693.0;882.0,684.0;754.0,549.0;707.0,582.0;653.0,550.0;627.0,591.0;574.0,494.0;345.0,541.0;112.0,544.0;94.0,508.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="18" outside="0" occluded="0" keyframe="1" points="0.0,588.0;0.0,719.0;1279.0,719.0;1279.0,661.0;1094.0,679.0;965.0,637.0;926.0,672.0;755.0,552.0;639.0,601.0;605.0,500.0;543.0,497.0;542.0,462.0;424.0,531.0;407.0,500.0;191.0,540.0;162.0,502.0;140.0,539.0;84.0,514.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="19" outside="0" occluded="0" keyframe="1" points="134.0,548.0;184.0,719.0;1279.0,719.0;1279.0,659.0;1225.0,673.0;1164.0,601.0;1141.0,624.0;1181.0,652.0;1095.0,682.0;959.0,636.0;909.0,661.0;776.0,582.0;759.0,524.0;716.0,582.0;623.0,583.0;525.0,460.0;454.0,533.0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+  </track>
+  <track id="1" label="traffic_sign">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="643.0" ytl="433.0" xbr="740.0" ybr="506.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="631.0" ytl="436.0" xbr="751.0" ybr="501.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="2" outside="1" occluded="0" keyframe="1" xtl="631.0" ytl="436.0" xbr="751.0" ybr="501.0"/>
+  </track>
+  <track id="4" label="traffic_sign">
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="171.0" ytl="490.0" xbr="217.0" ybr="523.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="201.0" ytl="504.0" xbr="218.0" ybr="521.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="3" outside="1" occluded="0" keyframe="1" xtl="201.0" ytl="504.0" xbr="218.0" ybr="521.0"/>
+  </track>
+  <track id="3" label="traffic_sign">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="734.0" ytl="265.0" xbr="780.0" ybr="295.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="734.0" ytl="265.0" xbr="777.0" ybr="296.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="734.0" ytl="267.0" xbr="768.0" ybr="291.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="735.0" ytl="267.0" xbr="769.0" ybr="292.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="734.0" ytl="267.0" xbr="768.0" ybr="292.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="741.0" ytl="273.0" xbr="759.0" ybr="292.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="6" outside="1" occluded="0" keyframe="1" xtl="741.0" ytl="273.0" xbr="759.0" ybr="292.0"/>
+  </track>
+  <track id="5" label="traffic_sign">
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="884.0" ytl="389.0" xbr="928.0" ybr="423.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="811.0" ytl="391.0" xbr="840.0" ybr="409.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="740.0" ytl="395.0" xbr="758.0" ybr="411.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="723.0" ytl="391.0" xbr="744.0" ybr="407.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="7" outside="1" occluded="0" keyframe="1" xtl="723.0" ytl="391.0" xbr="744.0" ybr="407.0"/>
+  </track>
+  <track id="2" label="traffic_sign">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="482.0" ytl="449.0" xbr="517.0" ybr="489.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="486.0" ytl="462.0" xbr="550.0" ybr="494.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="511.0" ytl="460.0" xbr="557.0" ybr="492.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="515.0" ytl="472.0" xbr="548.0" ybr="488.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="521.0" ytl="463.0" xbr="544.0" ybr="485.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="527.0" ytl="440.0" xbr="555.0" ybr="485.0">
+      <attribute name="group">chi_dan</attribute>
+    </box>
+    <box frame="12" outside="1" occluded="0" keyframe="1" xtl="527.0" ytl="440.0" xbr="555.0" ybr="485.0"/>
+  </track>
+  <track id="7" label="traffic_sign">
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="208.0" ytl="563.0" xbr="246.0" ybr="579.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="279.0" ytl="515.0" xbr="335.0" ybr="547.0">
+      <attribute name="group">cam</attribute>
+    </box>
+    <box frame="17" outside="1" occluded="0" keyframe="1" xtl="279.0" ytl="515.0" xbr="335.0" ybr="547.0"/>
+  </track>
+</annotations>

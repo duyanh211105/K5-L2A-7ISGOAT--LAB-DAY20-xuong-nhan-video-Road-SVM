@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>c10_prelabel</name>
+      <size>20</size>
+      <mode>interpolation</mode>
+    </task>
+  </meta>
+  <track id="1000" label="traffic_light">
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="32.50" ytl="277.55" xbr="61.45" ybr="341.38">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="9" outside="1" occluded="0" keyframe="1" xtl="32.50" ytl="277.55" xbr="61.45" ybr="341.38"/>
+  </track>
+  <track id="1001" label="traffic_light">
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="17.65" ytl="272.44" xbr="48.96" ybr="341.28">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="10" outside="1" occluded="0" keyframe="1" xtl="17.65" ytl="272.44" xbr="48.96" ybr="341.28"/>
+  </track>
+  <track id="1002" label="traffic_light">
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="3.99" ytl="268.21" xbr="36.37" ybr="337.27">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="11" outside="1" occluded="0" keyframe="1" xtl="3.99" ytl="268.21" xbr="36.37" ybr="337.27"/>
+  </track>
+</annotations>

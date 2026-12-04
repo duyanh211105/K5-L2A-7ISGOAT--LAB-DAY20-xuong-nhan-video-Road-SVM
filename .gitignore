@@ -2,3 +2,5 @@ raw/*.mp4
 __pycache__/
 *.pyc
 .DS_Store
+.yolo_cfg/
+*.pt
