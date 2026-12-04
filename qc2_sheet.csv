@@ -1,0 +1,6 @@
+sample_id,clip_id,frame,track_id,label,qc_code,severity,reviewer,description,status
+1,c03,5,1,traffic_light,OK,none,,Dat yeu cau,pass
+2,c04,10,2,lane,QCV-23,nhe,,Duong vach nhay 12px giua f09-f10,open
+3,c01,1,all,dataset,QCD-25,nang,,Kiem tra sources.csv du nguon va giay phep,pass
+4,c01,1,all,dataset,QCD-26,chinh,,Da lam mo bien so va mat nguoi tren slide/form,pass
+5,c01,1,all,dataset,QCD-27,nhe,,Du 20 frame/clip rong 1280px khong trung hash,pass
