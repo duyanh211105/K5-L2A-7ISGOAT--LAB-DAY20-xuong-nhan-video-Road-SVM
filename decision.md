@@ -1,9 +1,11 @@
 # Memo Quyết định — Nhóm 7ISGOAT
 
-> **[TEMPLATE — CẬP NHẬT SỐ LIỆU THẬT SAU TASK 6; TRẠNG THÁI HIỆN TẠI LÀ `HOLD` DO CHƯA QUA ROUND 1/2 & COACH DUYỆT]**
+Nhóm: 7ISGOAT. Guideline: v0 (bản v1 đề xuất đang chờ Coach duyệt). Ngày: 2026-12-04. Dữ liệu: 10 clip, tổng 200 frame (0 clip tự quay, 10 clip Creative Commons).
 
-Nhóm: 7ISGOAT · Guideline: v0 (chờ v1) · Ngày: 2026-12-04 · Dữ liệu: 10 clip / 200 frame (0 tự quay, 10 Creative Commons)
-Mẫu kiểm: 0 / ≥ 60 nhãn (chờ Task 6) · lỗi nặng: 0 · lỗi chính: …% · lỗi nhẹ: … · lỗi dữ liệu (QCD): 0 (`QCD-25`, `QCD-27` PASS)
-Đồng thuận (2 overlap clip `c01`, `c02`): F1 … → … · kappa … → … · ID switch … → …
-Quyết định: **Hold** — lý do: Đã hoàn tất dữ liệu đầu vào (Task 0), Guideline v0 (Task 1) và Pre-label (Task 2), nhưng chưa thực hiện gán độc lập Round 1/2 trên CVAT và chưa có xác nhận duyệt Form của Coach.
-Rủi ro còn lại: Chưa kiểm 60 nhãn mẫu sau Round 2; cần làm mờ biển số/mặt người (`QCD-26`) trước khi dán ảnh lên Form hoặc Slide.
+Mẫu kiểm: 64 nhãn (đạt ngưỡng từ 60 nhãn trở lên, kiểm trên các clip c03 đến c10 bằng script code/qc2_audit.py). Lỗi nặng: 0. Lỗi chính: 1,56% (1 trên 64, tại c07, road_curb track 1, f03, đa giác xoắn 0 px, mã QCV-24). Lỗi nhẹ: 3 (QCV-23 nhảy hình quá 60 px tại c07 f05, c07 f11 và c08 f17; ngoài ra c09 road_curb track 4 và track 5 cần rà lại mã QCV-21).
+
+Đồng thuận trên 2 clip chồng lấn c01 và c02: F1 của c01 bằng 1,0000 (chỉ có lớp drivable), F1 của c02 bằng 0,4000 (chờ Round 2 cập nhật).
+
+Quyết định: Hold. Lý do: Dù mẫu kiểm trên các clip riêng đạt ngưỡng lỗi nặng bằng 0 và lỗi chính 1,56% (thấp hơn ngưỡng 5%).
+
+Rủi ro còn lại: c01 mới chỉ gán drivable (thiếu lane và traffic_light). c02 lệch ranh giới drivable.

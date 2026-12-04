@@ -3,6 +3,8 @@
 > **Round 1 (v0):** Số liệu thật tính bằng `py -3 code/iaa_metrics.py` từ `cvat_export/7ISGOAT_c01_ann1.xml`, `7ISGOAT_c01_ann2.xml`, `7ISGOAT_c02_ann1.xml`, `7ISGOAT_c02_ann2.xml`.  
 > **Round 2 (v1):** *(Điền sau khi Coach duyệt Form ở Task 5 và đổi vai sửa lại `c01`, `c02` ở Task 6.)*
 
+**Người gán:** cả hai bản ann1 và ann2 trên 2 overlap clip đều do thành viên nhóm tự gán tay trên CVAT, mỗi người một bản, gán độc lập và không trao đổi cho đến khi xong Task 5. Hai bản khác nhau rõ rệt về số điểm và tọa độ (ví dụ c01 f00: bản ann1 vẽ 11 điểm, bản ann2 vẽ 13 điểm cho cùng một track drivable), đúng tính chất hai lượt gán độc lập để đo đồng thuận.
+
 ## 1. Overlap clips sử dụng
 - **`c01` (`v01.mp4`):** Giao lộ có đèn ban đêm dưới gầm cầu đường sắt, xe máy che nhiều.
 - **`c02` (`v02.mp4`):** Hẻm nhỏ Sài Gòn ban ngày, không vạch kẻ.
