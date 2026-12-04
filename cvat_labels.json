@@ -1,0 +1,71 @@
+[
+  {
+    "name": "lane",
+    "color": "#ffeb3b",
+    "type": "polyline",
+    "attributes": [
+      {
+        "name": "color",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "white",
+        "values": ["white", "yellow"]
+      },
+      {
+        "name": "style",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "solid",
+        "values": ["solid", "dashed", "double"]
+      }
+    ]
+  },
+  {
+    "name": "drivable",
+    "color": "#4caf50",
+    "type": "polygon",
+    "attributes": [
+      {
+        "name": "surface",
+        "mutable": false,
+        "input_type": "select",
+        "default_value": "asphalt",
+        "values": ["asphalt", "concrete", "other"]
+      }
+    ]
+  },
+  {
+    "name": "crosswalk",
+    "color": "#00bcd4",
+    "type": "polygon",
+    "attributes": []
+  },
+  {
+    "name": "traffic_light",
+    "color": "#f44336",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "color",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": ["red", "yellow", "green", "off", "unknown"]
+      }
+    ]
+  },
+  {
+    "name": "traffic_sign",
+    "color": "#2196f3",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "group",
+        "mutable": false,
+        "input_type": "select",
+        "default_value": "chi_dan",
+        "values": ["cam", "nguy_hiem", "hieu_lenh", "chi_dan", "phu"]
+      }
+    ]
+  }
+]
