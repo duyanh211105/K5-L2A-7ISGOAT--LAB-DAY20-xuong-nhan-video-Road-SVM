@@ -1,0 +1,11 @@
+clip_id,video_file,source_type,url_or_owner,licence_or_consent,recorded_date,location,start_time,scene,conditions,overlap,note
+c01,v01.mp4,creative_commons,https://www.youtube.com/watch?v=-dmbiBVPVZg (Vietnam Silent Routes),Creative Commons Attribution (CC BY),2024-12-05,Ha Noi,00:02:00,giao_lo_co_den,ngay,yes,Overlap clip 1 - giao lo trung tam Ha Noi
+c02,v02.mp4,creative_commons,https://www.youtube.com/watch?v=iVzfrRXy4DA (Be Meo U Official),Creative Commons Attribution (CC BY),2026-04-07,TP Ho Chi Minh,00:01:30,hem_vach_mo,ngay,yes,Overlap clip 2 - pho dong xe may che vach
+c03,v03.mp4,creative_commons,https://www.youtube.com/watch?v=ESAeLT-WZdY (Vietnam Silent Routes),Creative Commons Attribution (CC BY),2024-12-26,Ha Noi,00:02:00,giao_lo_co_den,dem,no,Giao lo Ha Noi ban dem
+c04,v04.mp4,creative_commons,https://www.youtube.com/watch?v=BoKMfY4SxpE (BenhDaXuongKhop.com),Creative Commons Attribution (CC BY),2019-02-05,Cao toc 5B Ha Noi - Hai Phong,00:00:30,duong_vach_ro,ngay,no,Duong cao toc vach ke ro
+c05,v05.mp4,creative_commons,https://www.youtube.com/watch?v=5CZia8r7I9A (Huu Phuc Vo),Creative Commons Attribution (CC BY),2026-01-17,Viet Nam,00:00:30,duong_vach_ro,ngay,no,Camera hanh trinh 70mai M800; chu gio/toc do goc duoi la vung khong gan
+c06,v06.mp4,creative_commons,https://www.youtube.com/watch?v=B53Y3b-LQv8 (Be Meo U Official),Creative Commons Attribution (CC BY),2026-04-02,TP Ho Chi Minh,00:01:30,hem_vach_mo,dem,no,Pho nho/dong xe may ban dem
+c07,v07.mp4,creative_commons,https://www.youtube.com/watch?v=jXScELvhzy8 (Life By Abe),Creative Commons Attribution (CC BY),2023-01-25,TP Ho Chi Minh,00:02:00,nhieu_bien_bao,dem,no,Quan 2 den Go Vap ban dem
+c08,v08.mp4,creative_commons,https://www.youtube.com/watch?v=CQQONlYUyeI (Racing Giggles),Creative Commons Attribution (CC BY),2021-01-15,Viet Nam,00:00:30,nhieu_bien_bao,ngay,no,Doan duong nhieu bien bao ban ngay
+c09,v09.mp4,creative_commons,https://www.youtube.com/watch?v=_6V5zvi9LDM (Baron Von Joy),Creative Commons Attribution (CC BY),2020-12-30,TP Ho Chi Minh,00:01:00,giao_lo_co_den,dem,no,Giao lo TP.HCM ban dem
+c10,v10.mp4,creative_commons,https://www.youtube.com/watch?v=YQl9c5gCjhg (Vietnam Silent Routes),Creative Commons Attribution (CC BY),2025-01-24,Ha Noi,00:02:00,duong_vach_ro,dem,no,Duong lon Ha Noi ban dem

@@ -1,0 +1,6 @@
+case_id,clip_id,frame_range,description,ann1_label,ann2_label,disagreement_type,cr_id,resolution
+EC-01,c01,f01-f20,[Mo ta ca kho 1],,,B,CR-7ISGOAT-01,
+EC-02,c01,f05-f12,[Mo ta ca kho 2],,,B,CR-7ISGOAT-02,
+EC-03,c02,f08-f15,[Mo ta ca kho 3],,,C,CR-7ISGOAT-03,
+EC-04,c02,f01-f10,[Mo ta ca kho 4],,,A,,Sua theo guideline v0
+EC-05,c03,f10-f14,[Mo ta ca kho 5 - loi du lieu neu co],,,D,,Ghi vao sources.csv note + vung khong gan
