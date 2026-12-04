@@ -1,0 +1,71 @@
+[
+  {
+    "name": "lane",
+    "color": "#ffd11a",
+    "type": "polyline",
+    "attributes": [
+      {
+        "name": "type",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "dashed",
+        "values": ["solid", "dashed", "double", "unknown"]
+      },
+      {
+        "name": "color",
+        "mutable": false,
+        "input_type": "select",
+        "default_value": "white",
+        "values": ["white", "yellow"]
+      }
+    ]
+  },
+  {
+    "name": "drivable",
+    "color": "#2ecc71",
+    "type": "polygon",
+    "attributes": [
+      {
+        "name": "surface",
+        "mutable": false,
+        "input_type": "select",
+        "default_value": "paved",
+        "values": ["paved", "rough"]
+      }
+    ]
+  },
+  {
+    "name": "traffic_light",
+    "color": "#e74c3c",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "color",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": ["unknown", "red", "yellow", "green", "off"]
+      }
+    ]
+  },
+  {
+    "name": "traffic_sign",
+    "color": "#3498db",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "sign_group",
+        "mutable": false,
+        "input_type": "select",
+        "default_value": "prohibition",
+        "values": ["prohibition", "warning", "mandatory", "instruction", "other"]
+      }
+    ]
+  },
+  {
+    "name": "road_curb",
+    "color": "#e67e22",
+    "type": "polyline",
+    "attributes": []
+  }
+]

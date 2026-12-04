@@ -1,0 +1,5 @@
+sample_id,clip_id,frame,label_or_scope,qc_code,severity,status,note
+1,c01-c10,all,sources.csv + raw/,QCD-25,nang,PASS,Du 10 video CC BY hop le co URL va giay phep trong sources.csv
+2,c01-c10,all,frames/c01..c10,QCD-27,nhe,PASS,Kiem tra bang code/check_data.py: 10 clip x 20 frame = 200 anh 1280px khong trung lap
+3,c01-c10,slide/form,anh trich xuat,QCD-26,chinh,PENDING,Phai lam mo bien so va mat nguoi ro truoc khi dan vao form/slide
+4,c03..c10,sample_60_labels,clip_rieng,QC1/QC2/QCV-21..24,chinh/nhe,PENDING,Reviewer kiem it nhat 60 nhan tu clip rieng o Task 6 sau Round 2

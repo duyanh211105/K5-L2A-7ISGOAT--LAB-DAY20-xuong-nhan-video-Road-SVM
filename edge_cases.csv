@@ -1,0 +1,6 @@
+case_id,clip_id,frame_range,description,annotator_diff,type_ABCD,form_id,status
+EC-01,c01,f01-f20,Vach lan giua duong bi xe may che khut lien tuc ban dem duoi gam cau duong sat,Nguoi ve tach thanh 2 track vs nguoi giu 1 track xuyen suot,B,CR-7ISGOAT-01,PENDING_COACH
+EC-02,c02,f01-f20,Pham vi polygon drivable trong hem nho co tinh le be tong sat cua nha dan khong,Nguoi bao gom ca mep xi mang vs nguoi chi lay long hem chinh,B,CR-7ISGOAT-02,PENDING_COACH
+EC-03,c03,f10-f20,Cum den giao thong phia xa (>30m) bi choi anh sang khong ro mau do/xanh o vai frame,Nguoi gan red vs nguoi gan unknown,C,CR-7ISGOAT-03,PENDING_COACH
+EC-04,c09,f08-f16,Bien chi dan xanh co nhieu dong chu kem bien cam phia tren gan chung mot cot,Nguoi gop 1 box vs nguoi tach 2 box theo nhom bien,B,PENDING,DRAFT
+EC-05,c04,f01-f10,Den chieu hau/den duong ban dem de bi pre-label nhan nham thanh traffic_light,Can quy tac loai tru den khong co khung den giao thong,A/Pre-label,NONE,LOGGED

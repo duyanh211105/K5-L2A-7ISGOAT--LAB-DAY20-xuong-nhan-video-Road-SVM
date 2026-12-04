@@ -1,0 +1,12 @@
+# Video goc lon (>100MB, khong day len GitHub)
+raw/
+
+# Model weights & cache
+*.pt
+*.pth
+*.onnx
+__pycache__/
+*.pyc
+
+# Thong tin nhay cam
+cookies.txt
