@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>7ISGOAT_c08</name>
+      <size>20</size>
+      <mode>interpolation</mode>
+      <original_size>
+        <width>1280</width>
+        <height>720</height>
+      </original_size>
+    </task>
+  </meta>
+  <track id="0" label="drivable" source="manual">
+    <polygon frame="0" outside="0" occluded="0" keyframe="1" points="1279.00,595.00;769.00,550.00;683.00,471.00;427.00,490.00;316.00,618.00;91.00,634.00;169.00,581.00;0.00,570.00;0.00,716.00;1279.00,717.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="5" outside="0" occluded="0" keyframe="1" points="1279.00,711.00;1003.00,602.00;845.00,629.00;766.00,509.00;650.00,477.00;0.00,659.00;4.00,717.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="10" outside="0" occluded="0" keyframe="1" points="965.00,716.00;912.00,561.00;666.00,477.00;0.00,650.00;0.00,717.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="15" outside="0" occluded="0" keyframe="1" points="1279.00,703.00;674.00,480.00;333.00,630.00;301.00,568.00;0.00,663.00;0.00,717.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="19" outside="0" occluded="0" keyframe="1" points="130.00,714.00;1279.00,700.00;671.00,482.00;230.00,596.00;238.00,679.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+  </track>
+</annotations>

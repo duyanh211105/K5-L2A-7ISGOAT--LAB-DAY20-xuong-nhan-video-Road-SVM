@@ -1,6 +1,68 @@
-sample_id,clip_id,frame,track_id,label,qc_code,severity,reviewer,description,status
-1,c03,5,1,traffic_light,OK,none,,Dat yeu cau,pass
-2,c04,10,2,lane,QCV-23,nhe,,Duong vach nhay 12px giua f09-f10,open
-3,c01,1,all,dataset,QCD-25,nang,,Kiem tra sources.csv du nguon va giay phep,pass
-4,c01,1,all,dataset,QCD-26,chinh,,Da lam mo bien so va mat nguoi tren slide/form,pass
-5,c01,1,all,dataset,QCD-27,nhe,,Du 20 frame/clip rong 1280px khong trung hash,pass
+sample_id,clip_id,frame,label_or_scope,qc_code,severity,status,note
+1,c03,f00,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+2,c03,f04,traffic_light#t1,QC1/QCV-21..24,none,PASS,track_id=1 (box) dat nguong kich thuoc va lien tuc
+3,c03,f07,traffic_light#t3,QC1/QCV-21..24,none,PASS,track_id=3 (box) dat nguong kich thuoc va lien tuc
+4,c03,f10,traffic_light#t2,QC1/QCV-21..24,none,PASS,track_id=2 (box) dat nguong kich thuoc va lien tuc
+5,c03,f12,traffic_light#t5,QC1/QCV-21..24,none,PASS,track_id=5 (box) dat nguong kich thuoc va lien tuc
+6,c03,f15,traffic_light#t3,QC1/QCV-21..24,none,PASS,track_id=3 (box) dat nguong kich thuoc va lien tuc
+7,c03,f17,traffic_light#t6,QC1/QCV-21..24,none,PASS,track_id=6 (box) dat nguong kich thuoc va lien tuc
+8,c03,f19,traffic_light#t6,QC1/QCV-21..24,none,PASS,track_id=6 (box) dat nguong kich thuoc va lien tuc
+9,c04,f00,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+10,c04,f03,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+11,c04,f05,traffic_light#t1,QC1/QCV-21..24,none,PASS,track_id=1 (box) dat nguong kich thuoc va lien tuc
+12,c04,f08,traffic_light#t1,QC1/QCV-21..24,none,PASS,track_id=1 (box) dat nguong kich thuoc va lien tuc
+13,c04,f11,traffic_light#t1,QC1/QCV-21..24,none,PASS,track_id=1 (box) dat nguong kich thuoc va lien tuc
+14,c04,f14,traffic_light#t1,QC1/QCV-21..24,none,PASS,track_id=1 (box) dat nguong kich thuoc va lien tuc
+15,c04,f16,traffic_light#t2,QC1/QCV-21..24,none,PASS,track_id=2 (box) dat nguong kich thuoc va lien tuc
+16,c04,f19,traffic_light#t2,QC1/QCV-21..24,none,PASS,track_id=2 (box) dat nguong kich thuoc va lien tuc
+17,c05,f00,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+18,c05,f03,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+19,c05,f05,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+20,c05,f08,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+21,c05,f11,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+22,c05,f14,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+23,c05,f16,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+24,c05,f19,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+25,c06,f00,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+26,c06,f02,lane#t3,QC1/QCV-21..24,none,PASS,track_id=3 (polyline) dat nguong kich thuoc va lien tuc
+27,c06,f05,lane#t3,QC1/QCV-21..24,none,PASS,track_id=3 (polyline) dat nguong kich thuoc va lien tuc
+28,c06,f08,lane#t2,QC1/QCV-21..24,none,PASS,track_id=2 (polyline) dat nguong kich thuoc va lien tuc
+29,c06,f11,lane#t1,QC1/QCV-21..24,none,PASS,track_id=1 (polyline) dat nguong kich thuoc va lien tuc
+30,c06,f14,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+31,c06,f17,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+32,c06,f19,lane#t3,QC1/QCV-21..24,none,PASS,track_id=3 (polyline) dat nguong kich thuoc va lien tuc
+33,c07,f00,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+34,c07,f03,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+35,c07,f05,road_curb#t1,QCV-23,nhe,FAIL,track_id=1 nhay hinh 66.97 px (4->5)
+36,c07,f08,road_curb#t1,QC1/QCV-21..24,none,PASS,track_id=1 (polyline) dat nguong kich thuoc va lien tuc
+37,c07,f11,drivable#t0,QCV-23,nhe,FAIL,track_id=0 nhay hinh 163.73 px (10->11)
+38,c07,f14,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+39,c07,f16,road_curb#t1,QC1/QCV-21..24,none,PASS,track_id=1 (polyline) dat nguong kich thuoc va lien tuc
+40,c07,f03,road_curb#t1,QCV-24,chinh,FAIL,track_id=1 polyline bi xoan/sut ve 0 px do dao thu tu dinh khi noi suy
+41,c08,f00,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+42,c08,f02,road_curb#t2,QC1/QCV-21..24,none,PASS,track_id=2 (polyline) dat nguong kich thuoc va lien tuc
+43,c08,f05,road_curb#t2,QC1/QCV-21..24,none,PASS,track_id=2 (polyline) dat nguong kich thuoc va lien tuc
+44,c08,f08,road_curb#t1,QC1/QCV-21..24,none,PASS,track_id=1 (polyline) dat nguong kich thuoc va lien tuc
+45,c08,f11,road_curb#t1,QC1/QCV-21..24,none,PASS,track_id=1 (polyline) dat nguong kich thuoc va lien tuc
+46,c08,f14,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+47,c08,f17,drivable#t0,QCV-23,nhe,FAIL,track_id=0 nhay hinh 99.55 px (16->17)
+48,c08,f19,road_curb#t2,QC1/QCV-21..24,none,PASS,track_id=2 (polyline) dat nguong kich thuoc va lien tuc
+49,c09,f00,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+50,c09,f02,road_curb#t4,QCV-21,nhe,CHECK_NEEDED,"track_id=4 road_curb ngat doan f08->f12, can Reviewer kiem tra noi ID"
+51,c09,f05,lane#t2,QC1/QCV-21..24,none,PASS,track_id=2 (polyline) dat nguong kich thuoc va lien tuc
+52,c09,f08,lane#t1,QC1/QCV-21..24,none,PASS,track_id=1 (polyline) dat nguong kich thuoc va lien tuc
+53,c09,f11,lane#t2,QC1/QCV-21..24,none,PASS,track_id=2 (polyline) dat nguong kich thuoc va lien tuc
+54,c09,f14,lane#t2,QC1/QCV-21..24,none,PASS,track_id=2 (polyline) dat nguong kich thuoc va lien tuc
+55,c09,f17,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+56,c09,f19,road_curb#t5,QCV-21,nhe,CHECK_NEEDED,"track_id=5 road_curb ngat doan f08->f12, can Reviewer kiem tra noi ID"
+57,c10,f00,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+58,c10,f03,road_curb#t2,QC1/QCV-21..24,none,PASS,track_id=2 (polyline) dat nguong kich thuoc va lien tuc
+59,c10,f06,traffic_light#t1,QC1/QCV-21..24,none,PASS,track_id=1 (box) dat nguong kich thuoc va lien tuc
+60,c10,f09,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+61,c10,f11,road_curb#t2,QC1/QCV-21..24,none,PASS,track_id=2 (polyline) dat nguong kich thuoc va lien tuc
+62,c10,f14,traffic_light#t1,QC1/QCV-21..24,none,PASS,track_id=1 (box) dat nguong kich thuoc va lien tuc
+63,c10,f17,drivable#t0,QC1/QCV-21..24,none,PASS,track_id=0 (polygon) dat nguong kich thuoc va lien tuc
+64,c10,f19,road_curb#t3,QC1/QCV-21..24,none,PASS,track_id=3 (polyline) dat nguong kich thuoc va lien tuc
+65,c01-c10,all,sources.csv,QCD-25,nang,PASS,Du 10 video CC BY hop le co URL va giay phep trong sources.csv
+66,c01-c03,evidence,evidence/*.jpg,QCD-26,chinh,PASS,Da che bien so xe va mat nguoi bang code/make_evidence.py tren 3 anh bang chung
+67,c01-c10,all,frames/c01..c10,QCD-27,nhe,PASS,code/check_data.py PASS: 10 clip x 20 frame = 200 anh 1280px khong trung lap

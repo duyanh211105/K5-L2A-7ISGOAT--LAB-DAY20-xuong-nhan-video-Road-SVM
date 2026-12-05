@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>31</id>
+      <name>7ISGOAT_c01_ann2</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-04 05:54:45.268875+00:00</created>
+      <updated>2026-12-04 07:15:49.222649+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>31</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>http://localhost:8080/api/tasks/31/dataset/export/api/jobs/31</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>phongdt</username>
+        <email>26ai.phongdt@vinuni.edu.vn</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#ffd11a</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>type</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>dashed</default_value>
+              <values>solid
+dashed
+double
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#2ecc71</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>surface</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>paved</default_value>
+              <values>paved
+rough</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#e74c3c</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>unknown
+red
+yellow
+green
+off</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#3498db</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>sign_group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>prohibition</default_value>
+              <values>prohibition
+warning
+mandatory
+instruction
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#e67e22</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-04 08:42:55.581899+00:00</dumped>
+  </meta>
+  <track id="0" label="drivable" source="manual">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="0.00,682.27;216.42,604.73;367.66,537.91;381.84,515.07;496.25,518.39;504.30,548.58;505.11,551.60;713.20,551.60;808.29,554.52;895.84,715.83;897.88,720.00;896.47,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="1" keyframe="1" outside="0" occluded="0" points="0.00,682.27;216.42,604.73;367.66,537.91;381.84,515.07;496.25,518.39;504.30,548.58;505.11,551.60;713.20,551.60;808.29,554.52;895.84,715.83;897.88,720.00;896.47,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="2" keyframe="1" outside="0" occluded="0" points="0.00,682.27;215.52,604.72;366.35,537.51;381.44,513.96;496.25,518.39;503.50,545.56;505.11,551.60;713.20,551.60;804.88,555.23;894.74,716.25;896.57,720.00;893.75,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="3" keyframe="1" outside="0" occluded="0" points="0.00,682.27;214.62,604.72;365.05,537.11;381.03,512.86;496.25,518.39;502.69,542.54;505.11,551.60;713.20,551.60;801.46,555.94;893.63,716.67;895.26,720.00;891.03,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="4" keyframe="1" outside="0" occluded="0" points="0.00,682.27;213.71,604.72;363.74,536.71;380.63,511.75;496.25,518.39;501.89,539.52;505.11,551.60;713.20,551.60;798.04,556.64;892.53,717.08;893.95,720.00;888.32,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="5" keyframe="1" outside="0" occluded="0" points="0.00,682.27;212.81,604.72;362.44,536.31;380.23,510.64;496.25,518.39;501.08,536.50;505.11,551.60;713.20,551.60;794.62,557.35;891.42,717.50;892.65,720.00;885.60,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="6" keyframe="1" outside="0" occluded="0" points="0.00,682.27;211.91,604.71;361.13,535.91;379.82,509.54;496.25,518.39;500.28,533.49;505.11,551.60;713.20,551.60;791.20,558.06;890.32,717.92;891.34,720.00;882.88,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="7" keyframe="1" outside="0" occluded="0" points="0.00,682.27;211.01,604.71;359.82,535.51;379.42,508.43;496.25,518.39;499.47,530.47;505.11,551.60;713.20,551.60;787.78,558.77;889.22,718.33;890.03,720.00;880.17,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="8" keyframe="1" outside="0" occluded="0" points="0.00,682.27;210.11,604.71;358.52,535.10;379.01,507.32;496.25,518.39;498.67,527.45;505.11,551.60;713.20,551.60;784.36,559.48;888.11,718.75;888.72,720.00;877.45,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="9" keyframe="1" outside="0" occluded="0" points="0.00,682.27;209.20,604.71;357.21,534.70;378.61,506.21;496.25,518.39;497.86,524.43;505.11,551.60;713.20,551.60;780.94,560.18;887.01,719.17;887.42,720.00;874.73,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="10" keyframe="0" outside="0" occluded="0" points="0.00,682.27;208.30,604.70;355.91,534.30;378.20,505.11;496.25,518.39;497.06,521.41;505.11,551.60;713.20,551.60;777.52,560.89;885.90,719.58;886.11,720.00;872.02,720.00;-0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="11" keyframe="1" outside="0" occluded="0" points="0.00,682.27;207.40,604.70;354.60,533.90;377.80,504.00;496.25,518.39;505.11,551.60;713.20,551.60;774.10,561.60;884.80,720.00;869.30,720.00;0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="12" keyframe="1" outside="0" occluded="0" points="0.00,682.27;207.40,604.70;354.60,533.90;377.80,504.00;496.25,518.39;505.11,551.60;713.20,551.60;774.10,561.60;884.80,720.00;869.30,720.00;0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="13" keyframe="1" outside="0" occluded="0" points="0.00,682.27;207.40,604.70;354.60,533.90;377.80,504.00;496.25,518.39;505.11,551.60;713.20,551.60;774.10,561.60;884.80,720.00;869.30,720.00;0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="14" keyframe="1" outside="0" occluded="0" points="0.00,682.27;207.40,604.70;354.60,533.90;377.80,504.00;496.25,518.39;505.11,551.60;713.20,551.60;774.10,561.60;884.80,720.00;869.30,720.00;0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="15" keyframe="1" outside="0" occluded="0" points="0.00,682.27;207.40,604.70;354.60,533.90;377.80,504.00;496.25,518.39;505.11,551.60;713.20,551.60;774.10,561.60;884.80,720.00;869.30,720.00;0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="16" keyframe="1" outside="0" occluded="0" points="0.00,682.27;207.40,604.70;354.60,533.90;377.80,504.00;496.25,518.39;505.11,551.60;713.20,551.60;774.10,561.60;884.80,720.00;869.30,720.00;0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="17" keyframe="1" outside="0" occluded="0" points="0.00,682.27;207.40,604.70;354.60,533.90;377.80,504.00;496.25,518.39;505.11,551.60;713.20,551.60;774.10,561.60;884.80,720.00;869.30,720.00;0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="18" keyframe="1" outside="0" occluded="0" points="0.00,682.27;207.40,604.70;354.60,533.90;377.80,504.00;496.25,518.39;505.11,551.60;713.20,551.60;774.10,561.60;884.80,720.00;869.30,720.00;0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="19" keyframe="1" outside="0" occluded="0" points="0.00,682.27;207.40,604.70;354.60,533.90;377.80,504.00;496.25,518.39;505.11,551.60;713.20,551.60;774.10,561.60;884.80,720.00;869.30,720.00;0.00,720.00" z_order="0">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+  </track>
+</annotations>

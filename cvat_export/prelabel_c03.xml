@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>7ISGOAT_c03</name>
+      <size>20</size>
+      <mode>interpolation</mode>
+      <original_size>
+        <width>1280</width>
+        <height>724</height>
+      </original_size>
+    </task>
+  </meta>
+  <track id="0" label="drivable" source="manual">
+    <polygon frame="0" outside="0" occluded="0" keyframe="1" points="590.00,690.00;601.00,722.00;924.00,723.00;923.00,633.00;852.00,641.00;835.00,620.00;763.00,619.00;743.00,640.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="5" outside="0" occluded="0" keyframe="1" points="913.00,656.00;889.00,606.00;858.00,606.00;838.00,630.00;781.00,630.00;777.00,607.00;735.00,606.00;533.00,683.00;544.00,722.00;912.00,723.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="10" outside="0" occluded="0" keyframe="1" points="872.00,648.00;829.00,658.00;798.00,608.00;761.00,609.00;759.00,634.00;677.00,636.00;673.00,610.00;591.00,612.00;572.00,640.00;460.00,669.00;456.00,719.00;871.00,722.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="15" outside="0" occluded="0" keyframe="1" points="806.00,647.00;686.00,660.00;655.00,638.00;652.00,594.00;601.00,596.00;584.00,630.00;508.00,631.00;506.00,599.00;405.00,600.00;385.00,635.00;323.00,636.00;318.00,709.00;781.00,722.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+    <polygon frame="19" outside="0" occluded="0" keyframe="1" points="367.00,706.00;961.00,721.00;938.00,663.00;916.00,700.00;856.00,676.00;737.00,697.00;697.00,668.00;692.00,611.00;639.00,608.00;610.00,652.00;525.00,649.00;527.00,610.00;411.00,612.00">
+      <attribute name="surface">paved</attribute>
+    </polygon>
+  </track>
+  <track id="1" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="1126.11" ytl="359.31" xbr="1144.57" ybr="406.79">
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="1132.06" ytl="353.68" xbr="1150.76" ybr="403.08">
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="1137.05" ytl="347.85" xbr="1156.40" ybr="396.79">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="1135.93" ytl="340.81" xbr="1156.50" ybr="390.81">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="1137.28" ytl="346.14" xbr="1155.84" ybr="362.46">
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="7" label="traffic_light" source="manual">
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="1079.06" ytl="319.10" xbr="1099.87" ybr="370.03">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="1080.85" ytl="319.33" xbr="1100.81" ybr="336.86">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="1076.13" ytl="317.37" xbr="1096.53" ybr="335.57">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="1064.84" ytl="316.72" xbr="1085.05" ybr="334.84">
+      <attribute name="color">green</attribute>
+    </box>
+  </track>
+  <track id="12" label="traffic_light" source="manual">
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="1030.12" ytl="306.12" xbr="1051.49" ybr="358.50">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="1018.48" ytl="302.92" xbr="1039.99" ybr="356.19">
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="1013.05" ytl="300.57" xbr="1034.87" ybr="354.15">
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="1000.18" ytl="298.77" xbr="1022.09" ybr="353.76">
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="25" label="traffic_light" source="manual">
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="870.76" ytl="268.85" xbr="892.38" ybr="327.47">
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="868.35" ytl="263.30" xbr="890.34" ybr="322.67">
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="873.77" ytl="257.80" xbr="896.35" ybr="319.18">
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="886.12" ytl="253.54" xbr="908.98" ybr="316.07">
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="26" label="traffic_light" source="manual">
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="935.40" ytl="289.76" xbr="956.88" ybr="308.92">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="934.87" ytl="284.53" xbr="956.43" ybr="304.32">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="941.60" ytl="279.97" xbr="963.84" ybr="300.17">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="937.28" ytl="275.45" xbr="959.72" ybr="296.30">
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="27" label="traffic_light" source="manual">
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="895.91" ytl="288.16" xbr="916.88" ybr="306.59">
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="894.20" ytl="283.13" xbr="915.44" ybr="301.82">
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="900.61" ytl="277.88" xbr="921.64" ybr="297.88">
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="28" label="traffic_light" source="manual">
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="1050.10" ytl="391.08" xbr="1066.19" ybr="408.89">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="1050.81" ytl="387.74" xbr="1067.82" ybr="406.02">
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="1059.87" ytl="387.09" xbr="1077.04" ybr="405.11">
+      <attribute name="color">green</attribute>
+    </box>
+  </track>
+</annotations>

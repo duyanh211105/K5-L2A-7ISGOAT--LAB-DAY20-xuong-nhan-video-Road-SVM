@@ -1,48 +1,42 @@
 [
   {
     "name": "lane",
-    "color": "#ffeb3b",
+    "color": "#ffd11a",
     "type": "polyline",
     "attributes": [
       {
-        "name": "color",
+        "name": "type",
         "mutable": true,
+        "input_type": "select",
+        "default_value": "dashed",
+        "values": ["solid", "dashed", "double", "unknown"]
+      },
+      {
+        "name": "color",
+        "mutable": false,
         "input_type": "select",
         "default_value": "white",
         "values": ["white", "yellow"]
-      },
-      {
-        "name": "style",
-        "mutable": true,
-        "input_type": "select",
-        "default_value": "solid",
-        "values": ["solid", "dashed", "double"]
       }
     ]
   },
   {
     "name": "drivable",
-    "color": "#4caf50",
+    "color": "#2ecc71",
     "type": "polygon",
     "attributes": [
       {
         "name": "surface",
         "mutable": false,
         "input_type": "select",
-        "default_value": "asphalt",
-        "values": ["asphalt", "concrete", "other"]
+        "default_value": "paved",
+        "values": ["paved", "rough"]
       }
     ]
   },
   {
-    "name": "crosswalk",
-    "color": "#00bcd4",
-    "type": "polygon",
-    "attributes": []
-  },
-  {
     "name": "traffic_light",
-    "color": "#f44336",
+    "color": "#e74c3c",
     "type": "rectangle",
     "attributes": [
       {
@@ -50,22 +44,28 @@
         "mutable": true,
         "input_type": "select",
         "default_value": "unknown",
-        "values": ["red", "yellow", "green", "off", "unknown"]
+        "values": ["unknown", "red", "yellow", "green", "off"]
       }
     ]
   },
   {
     "name": "traffic_sign",
-    "color": "#2196f3",
+    "color": "#3498db",
     "type": "rectangle",
     "attributes": [
       {
-        "name": "group",
+        "name": "sign_group",
         "mutable": false,
         "input_type": "select",
-        "default_value": "chi_dan",
-        "values": ["cam", "nguy_hiem", "hieu_lenh", "chi_dan", "phu"]
+        "default_value": "prohibition",
+        "values": ["prohibition", "warning", "mandatory", "instruction", "other"]
       }
     ]
+  },
+  {
+    "name": "road_curb",
+    "color": "#e67e22",
+    "type": "polyline",
+    "attributes": []
   }
 ]

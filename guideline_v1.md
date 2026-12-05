@@ -1,69 +1,47 @@
-# Guideline v1 — Nhóm 7ISGOAT (Road/SVM Video)
+# Guideline v1 — Nhóm 7ISGOAT (Cập nhật từ v0 theo 3 form đã duyệt)
 
-**Phiên bản:** v1 (dự thảo, chờ coach duyệt 6 form CR-7ISGOAT-01…06) · **Ngày:** 2026-12-04 · **Dữ liệu áp dụng:** 10 clip (200 frame) trong `sources.csv`
+> **Trạng thái:** Kế thừa toàn bộ `guideline_v0.md` và bổ sung 3 quy tắc từ Task 5 (trong file `cr_forms.csv`, cả 3 form đã duyệt ngày 2026-12-04). Hiệu lực chính thức từ ngày duyệt.
 
-> Thay đổi so với v0 được đánh dấu **[CR-xx]** và ghi đủ trong `changelog.md`. Form nào bị coach trả **Reject** thì quy tắc tương ứng trở về như v0. Form bị trả **Need info** thì giữ v0 cho đến khi gửi lại.
-> Căn cứ: đồng thuận v0 trên 2 overlap clip `c02` và `c10` (`iaa_report.md`) cho F1 = 0,546, `drivable` = 0,000, `traffic_light` = 0,521, kappa `lane.style` = 0,000.
+**Phạm vi dữ liệu:** 10 clip, mỗi clip 20 frame, tổng cộng 200 frame từ c01 đến c10. Gồm giao lộ có đèn (c01, c03, c04, c10), đường có vạch kẻ rõ (c05, c06, c07, c09, c10), hẻm và phố nhỏ không có vạch (c02, c08), đoạn nhiều biển báo, và 4 clip quay ban đêm.
 
-## 1. Năm lớp nhãn chính (không đổi so với v0)
-- 3/10 clip là phố nhỏ, hẻm không vạch hoặc vạch mờ (`c02, c06, c07`), nên cần `drivable` và `traffic_sign`.
-- 2/10 clip là giao lộ có đèn (`c09, c10`), nên cần `traffic_light` và `crosswalk`.
-- 5/10 clip có vạch làn rõ, nên cần `lane`.
+## 1. 5 lớp nhãn chính (theo Road v2.0)
 
-| Lớp nhãn | Hình vẽ | Thuộc tính bắt buộc | Phạm vi hình vẽ (mới ở v1) |
-|---|---|---|---|
-| `lane` | Polyline | `color` (`white`/`yellow`), `style` (`solid`/`dashed`/`double`), `occluded` | Theo tâm vạch, từ điểm gần nhất đến điểm xa nhất còn thấy |
-| `drivable` | Polygon | `surface` (`asphalt`/`concrete`/`other`), `occluded` | **Vẽ amodal**, cắt ở mép vùng không gán của thân xe mình **[CR-03, CR-04]** |
-| `crosswalk` | Polygon | `occluded` | Bao toàn bộ dải vạch qua đường |
-| `traffic_light` | Rectangle | `color` (`red`/`yellow`/`green`/`off`/`unknown`), `occluded` | **1 box = vỏ của 1 mặt đèn, không gồm ô đếm ngược** **[CR-01]** |
-| `traffic_sign` | Rectangle | `group` (`cam`/`nguy_hiem`/`hieu_lenh`/`chi_dan`/`phu`), `occluded` | **1 box = 1 tấm biển** **[CR-02]** |
+1. **`lane`** — vẽ dạng `polyline`, thuộc tính `type` là `solid`, `dashed`, `double` hoặc `unknown`; thuộc tính `color` là `white` hoặc `yellow`. Dùng cho các tuyến đường trục có vạch kẻ (c01, c05, c06, c07, c09, c10).
+2. **`drivable`** — vẽ dạng `polygon`, thuộc tính `surface` là `paved` (nhựa, bê tông) hoặc `rough` (lồi lõm). Bắt buộc gán cho toàn bộ 10 clip, đặc biệt là hẻm không có vạch (c02, c08).
+3. **`traffic_light`** — vẽ dạng `box`, thuộc tính `color` là `red`, `yellow`, `green`, `off` hoặc `unknown`. Dùng tại 4 clip giao lộ (c01, c03, c04, c10).
+4. **`traffic_sign`** — vẽ dạng `box`, thuộc tính `sign_group` là `prohibition`, `warning`, `mandatory`, `instruction` hoặc `other`. Dùng ở c03, c04, c05, c07, c09.
+5. **`road_curb`** — vẽ dạng `polyline`, xác định mép đường, bó vỉa hè, dải phân cách hoặc mép rãnh hẻm (c02, c05, c07, c08, c09, c10).
 
-> **Không gán:** xe máy, ô tô, xe tải, xe buýt, người đi bộ, người đi xe đạp. Khi các vật này che phần tử đường, bật `occluded`.
+> **Không gán nhãn cho:** xe máy, ô tô, xe tải, xe buýt, người đi bộ, người đi xe đạp. Khi phương tiện che một phần đối tượng đường, vẫn giữ track và bật thuộc tính `occluded=1`.
 
-## 2. Năm quy tắc cốt lõi cho video
-1. **Giữ ID nhất quán (`QCV-21`):** mỗi phần tử đường còn trong cảnh chỉ có một `track_id` suốt clip. Không gộp hai vật vào một ID.
-2. **Xử lý che khuất bởi xe:**
-   - **Vạch, đèn, biển:** vẽ theo phần nhìn thấy và bật `occluded=1`. Nếu bị che kín ≤ 3 frame rồi hiện lại đúng vị trí thì giữ ID cũ (`outside=1` ở các frame bị che kín). Nếu che quá 3 frame và không chắc là cùng vật thì mở track mới và ghi vào `edge_cases.csv`.
-   - **`drivable` [CR-04]:** vẽ amodal, tức bao cả phần mặt đường dưới xe cộ và người. Bật `occluded=1` khi xe che quá 20% diện tích. Chỉ khoét các vật cố định không chạy xe được: dải phân cách, bồn hoa, vỉa hè, trụ cầu.
-3. **Kết thúc track (`QCV-24`):** bật `outside=1` ở frame đầu tiên vật ra khỏi khung hình hoặc không còn xác định được.
-4. **Mở track mới:**
-   - Chỉ mở khi phần tử xuất hiện rõ: box ≥ 12×12 px, hoặc thấy rõ ≥ 20% chiều dài vạch làn.
-   - **[CR-05]** Đèn và biển chỉ gán khi thấy được mặt quay về camera trong ít nhất 1 frame. Thấy mặt sau, cạnh bên, hoặc không xác định được mặt thì không gán.
-   - **[CR-02]** Nhiều biển trên cùng một cột: mỗi tấm ≥ 12×12 px là một track riêng. Biển phụ (chữ nhật trắng dưới biển chính) là track riêng với `group=phu`.
-5. **Chống flicker (`QCV-22`) và chống giật (`QCV-23`):**
-   - Chỉ đổi `traffic_light.color` đúng tại frame đèn đổi màu thật.
-   - Thuộc tính tĩnh (`lane.style`, `lane.color`, `traffic_sign.group`, `drivable.surface`) chọn một lần cho cả track và không đổi giữa chừng.
-   - Dùng keyframe + nội suy của CVAT. Hình nhảy quá 10 px giữa hai frame liền nhau mà không do xe chuyển động thì phải thêm keyframe.
-   - Khi xe rẽ gắt (như `c02` f00–f07), đặt keyframe dày hơn: tối đa 2 frame một keyframe.
+## 2. 5 quy tắc bắt buộc cho chuỗi video (20 frame mỗi clip)
 
-## 3. Quy tắc thuộc tính (mới ở v1)
-- **`traffic_light` [CR-01]:**
-  - Box bao vỏ của một mặt đèn, gồm mọi khoang dù đang sáng hay tắt.
-  - **Không gồm** ô đếm ngược, biển phụ hay giá treo.
-  - Hai mặt đèn cạnh nhau trên cùng giá thì vẽ 2 box.
-  - `color` là màu của khoang đang sáng. Mờ hoặc chói không đọc được thì để `unknown`.
-- **`traffic_sign.group`**, theo hình dạng của QCVN 41 (nhắc lại cho rõ, có ca loại A EC-11):
-  - tròn viền đỏ → `cam`
-  - tam giác viền đỏ → `nguy_hiem`
-  - **tròn nền xanh** → `hieu_lenh`
-  - **vuông hoặc chữ nhật nền xanh** → `chi_dan` (ví dụ I.407a "đường một chiều")
-  - chữ nhật trắng dưới biển chính → `phu`
-  - **[CR-05]** Bảng chữ không đọc được và không có các hình dạng trên thì coi là bảng quảng cáo, không gán.
-- **`lane.style` [CR-06]:**
-  - Chọn theo cả track, nhìn toàn clip.
-  - Chỉ gán `dashed` khi thấy rõ ≥ 2 khoảng đứt trong ít nhất 1 frame.
-  - Gán `double` khi thấy 2 vạch song song.
-  - Các trường hợp còn lại gán `solid`, và ghi `style_uncertain` vào `edge_cases.csv`.
+1. **Giữ ID liên tục (`QCV-21`):** Một vạch, biển báo hoặc cột đèn chỉ mang một `track_id` duy nhất, xuyên suốt từ lúc vật vào đến lúc ra khỏi khung hình.
+2. **Xử lý khi bị che khuất:** Nếu bị che từ 5 frame trở xuống (mở rộng thành không quá 6 frame với vạch lane thẳng hàng theo quy tắc CR-7ISGOAT-01) và xác định chắc chắn là cùng một vật, giữ nguyên `track_id` và đánh dấu `occluded=1`. Nếu bị che vượt ngưỡng hoặc mất hẳn hướng vật, kết thúc track bằng `outside=1` và mở track mới khi vật xuất hiện lại.
+3. **Vòng đời track (`QCV-24`):** Chỉ bắt đầu track ở frame mà vật đạt kích thước tối thiểu (12 x 12 px với box; dài từ 20 px trở lên với polyline). Đặt `outside=1` ngay tại frame vật ra khỏi khung hình.
+4. **Độ mượt hình vẽ và nội suy (`QCV-23`):** Vẽ ở các keyframe và để CVAT tự nội suy giữa các frame. Hạn chế dịch chuyển đột ngột quá 10 px giữa 2 frame liền nhau nếu không phải do chuyển động thực của camera.
+5. **Ổn định thuộc tính (`QCV-22`):** Chỉ đổi thuộc tính `color` của `traffic_light` tại đúng frame đèn đổi màu thật ngoài thực tế, không để nhảy qua lại vô căn cứ.
 
-## 4. Vùng không gán (Ignore regions)
-- **Dòng chữ camera hành trình / GPS (`c05`, `c06`):** dải chữ `70mai M800`, ngày giờ, tốc độ, toạ độ GPS ở đáy `c05`; chữ `27°C Tp.HCM` ở góc dưới trái `c06`. Phải làm mờ khi đưa ra ngoài nhóm (QCD-26).
-- **Thân xe của mình (`c02`, `c04`, `c06`, `c08`):** tay lái, ghi-đông, gương xe máy, tay người lái (`c02, c06`); cần gạt mưa (`c04`); tap-lô và nắp capo (`c08`).
-  - **[CR-03]** Không polygon nào được đi vào vùng này. Cạnh dưới của `drivable` đi sát mép trên của vùng.
-  - Mặt đường lộ ra hai bên ghi-đông vẫn thuộc `drivable`.
-- **Overlay giao diện video (`c03`):** nút Like/Subscribe ở cạnh dưới giữa.
-- **Lỗi dữ liệu loại D (`c02` f00–f07):** ngược nắng làm chói vùng trên và vạch ở xa. Không gán phần tử nào không xác định được, và ghi `note` trong `sources.csv`.
-- Đèn hoặc biển < 12 px, hoặc không thấy mặt quay về camera **[CR-05]**.
+## 3. Vùng không gán và quyền riêng tư (`QCD-26`)
 
-## 5. Ca còn chưa rõ (chờ thêm bằng chứng)
-1. **`c04`, `c08` (giá long môn):** một bảng chỉ dẫn lớn chia nhiều ô làn. Tạm áp dụng CR-02 (mỗi tấm vật lý là 1 box). Cần kiểm trên `c04` xem bảng có tách tấm được không.
-2. **Quy tắc nối track khi bị che quá 3 frame:** 2 overlap clip có ID switch = 0, nên chưa có bằng chứng để chỉnh ngưỡng 3 frame.
+- Phần đầu xe máy, đồng hồ và 2 gương chiếu hậu ở đáy khung hình của clip c02, cùng phần tap-lô và nắp capo nếu xuất hiện.
+- Logo kênh nhỏ ở góc trên bên trái của clip c03 (chiếm dưới 2% khung hình).
+- Vệt lóa đèn xe hoặc đèn đường quá chói, vật thể nhỏ hơn 12 x 12 px, và biển quảng cáo của cửa hàng dọc hai bên đường.
+- **Quyền riêng tư (`QCD-26`):** Mọi ảnh chụp đưa ra ngoài thư mục nhóm (Form CR, slide present) phải làm mờ biển số xe và mặt người nhìn rõ, dùng script `code/make_evidence.py`.
+
+## 4. Bổ sung quy tắc
+
+### Vạch bị xe máy che và gán đủ lớp ở giao lộ (c01, EC-01)
+
+- Với vạch `lane` thẳng hàng (độ lệch phương không quá 10 px giữa đoạn trước và sau khi bị che), cho phép giữ cùng một `track_id` và bật `occluded=1` khi bị xe máy che tối đa 6 frame (1,2 giây), miễn là còn nhìn thấy ít nhất một đầu vạch. Chỉ đặt `outside=1` khi bị che quá 6 frame hoặc mất hoàn toàn hướng vạch.
+- Ở Round 2, clip c01 bắt buộc gán đủ 3 lớp `drivable`, `lane` và `traffic_light` (với vật đạt tối thiểu 12 x 12 px) thay vì chỉ gán `drivable` như ở Round 1.
+
+### Ranh giới drivable trong hẻm nhỏ (c02, c08, EC-02)
+
+- Polygon `drivable` chỉ tính phần lòng hẻm nơi xe máy lưu thông liên tục, dừng lại tại mép rãnh thoát nước hoặc bậc thềm cửa nhà dân, không bao gồm bậc dắt xe và bậu cửa.
+- Cạnh dưới của `drivable` cắt sát phía trên vùng không gán (đầu xe máy, đồng hồ, 2 gương ở đáy clip c02), và vẽ thêm 2 đường `road_curb` dọc theo mép hẻm.
+
+### Cụm đèn nhiều khoang và đèn xa, nhấp nháy (c03, c04, c10, EC-03)
+
+- Mỗi khoang đèn có chức năng riêng (đèn tròn chính, đèn mũi tên xanh rẽ phải) là một box `traffic_light` độc lập, không gộp ô đếm ngược vào box đèn.
+- Đèn ở xa quá 30 m hoặc chói đến không phân biệt được màu trong từ 2 frame liên tiếp trở lên thì gán `color=unknown`. Trường hợp đèn mũi tên nhấp nháy thật theo chu kỳ dài quá 1 giây (như c03, track_id 3, tắt từ f03 đến f09 rồi bật xanh lại từ f10 đến f19) phải ghi chú vào `edge_cases.csv` để Reviewer phân biệt với lỗi flicker `QCV-22`.

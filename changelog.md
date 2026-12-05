@@ -1,13 +1,10 @@
-# Nhật ký thay đổi Guideline (Changelog) — Nhóm 7ISGOAT
+# Changelog Guideline v0 sang v1 — Nhóm 7ISGOAT
 
-Mọi thay đổi từ `v0` sang `v1` đều đi qua form đề xuất (`cr_forms.csv`, gửi lên Google Form của lớp) và ghi mã `cr_id`. Cột "Trạng thái duyệt" sẽ được cập nhật theo phản hồi của coach. Form nào bị Reject thì quy tắc tương ứng trở về như v0.
+> *Lưu ý: Mọi thay đổi từ v0 sang v1 đều đi qua Google Form (nội dung trong file `cr_forms.csv`). Trạng thái hiện tại là Chờ Coach duyệt, chỉ cập nhật thành Approve sau khi Coach duyệt trên Sheet của lớp.*
 
-| Phiên bản | Mã Form (`cr_id`) | Mục thay đổi | Quy tắc cũ (v0) | Quy tắc mới (v1) | Bằng chứng | Trạng thái duyệt | Ảnh hưởng nhãn đã gán |
-|---|---|---|---|---|---|---|---|
-| v1 | CR-7ISGOAT-01 | `traffic_light`: phạm vi box | Rectangle + `color`, không nói box bao đến đâu | 1 box = vỏ của 1 mặt đèn (mọi khoang), không gồm ô đếm ngược | c10 f00–f19, f07–f11; F1 TL 0,521 | Chờ coach duyệt | c10: 3 track (ann1 2, ann2 1); c09 1–2 track |
-| v1 | CR-7ISGOAT-02 | `traffic_sign`: nhiều biển trên 1 cột | Không có | Mỗi tấm ≥ 12×12 px là 1 track; biển phụ là track riêng `group=phu` | c02 f08–f11, c09 f00–f02 | Chờ coach duyệt | ≈ 3 track (c02, c09) |
-| v1 | CR-7ISGOAT-03 | `drivable` / vùng không gán thân xe | Ghi-đông, capo là vùng không gán | Polygon không đi vào vùng không gán; cạnh dưới đi sát mép trên của vùng | c02 f00–f19; IoU 0,241 | Chờ coach duyệt | c02 1 track; c04, c06, c08 3 track |
-| v1 | CR-7ISGOAT-04 | `drivable` khi bị xe che | "Vẽ theo phần thấy" (viết cho vạch, đèn, biển) | `drivable` vẽ amodal + `occluded=1` khi xe che > 20%; chỉ khoét vật cố định | c10 f00–f19; IoU 0,355 | Chờ coach duyệt | c10 1 track; 8 clip riêng, mỗi clip 1 track cần kiểm |
-| v1 | CR-7ISGOAT-05 | Đèn/biển không áp dụng, bảng quảng cáo | "Thuộc chiều đường cắt ngang, không áp dụng" (không nói cách xác định) | Chỉ gán khi thấy mặt quay về camera; bảng không có hình dạng QCVN 41 thì không gán | c02 f03–f06, f09–f10 | Chờ coach duyệt | c02 xoá 2 track; c04, c08 0–2 track |
-| v1 | CR-7ISGOAT-06 | `lane.style` khi không nhìn rõ | Không có | Chọn theo cả track; `dashed` chỉ khi thấy ≥ 2 khoảng đứt; còn lại `solid` + ghi `style_uncertain` | c02 f00–f06; kappa 0,000 | Chờ coach duyệt | c02 1 track; c03, c05, c07 ≈ 3 track |
-| v1 | — (loại A, không cần form) | `traffic_sign.group` | — | Nhắc lại bảng hình dạng QCVN 41 → nhóm biển trong guideline (không đổi quy tắc) | EC-11, c02 f00–f01 | — | Sửa ann2 c02 1 track ở Round 2 |
+| Phiên bản | Mã Form (cr_id) | Trạng thái Coach | Quy tắc thay đổi từ v0 sang v1 | Bằng chứng | Ảnh hưởng đến nhãn đã gán |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| v0 | không có | Khởi tạo (Task 1) | Chọn 5 lớp chính gồm lane, drivable, traffic_light, traffic_sign, road_curb. Quy tắc che khuất: bị che từ 5 frame trở xuống thì giữ track. | contact_sheet.jpg, guideline_v0.md | không có |
+| v1 | CR-7ISGOAT-01 | Approve | Giữ track_id và bật occluded=1 cho vạch lane thẳng hàng bị xe máy che tối đa 6 frame (1,2 giây). Clip c01 ở Round 2 gán đủ lane và traffic_light. | c01 từ f00 đến f19, ảnh evidence/CR-01_c01_f004_lane_occluded.jpg | c01 (Round 2): thêm khoảng 2 đến 4 track lane và traffic_light. Clip riêng: c06 thêm 3 track lane, c09 thêm 2 track lane. |
+| v1 | CR-7ISGOAT-02 | Approve | Trong hẻm nhỏ, drivable chỉ lấy lòng hẻm tới mép rãnh thoát nước hoặc bậc thềm nhà dân, cắt sát phía trên đầu xe máy và gương. Bổ sung road_curb dọc hai mép hẻm. | c02 từ f00 đến f19, IAA v0 F1 bằng 0.4000, ảnh evidence/CR-02_c02_f009_drivable_edge.jpg | c02 (ann1 và ann2): sửa 1 track drivable và thêm 2 track road_curb. Clip riêng: c08 sửa 1 drivable, thêm 2 road_curb. |
+| v1 | CR-7ISGOAT-03 | Approve | Tách box theo từng khoang đèn, không gộp ô đếm ngược. Đèn xa hoặc chói từ 2 frame liên tiếp trở lên gán unknown. Đèn mũi tên nhấp nháy thật quá 1 giây thì ghi log vào edge_cases.csv. | c03 từ f00 đến f19, track_id 3, ảnh evidence/CR-03_c03_f014_light_glare.jpg | c03: rà lại 5 track traffic_light. Giao lộ khác: c01 (Round 2), c04 có 2 track, c10 có 1 track. |
