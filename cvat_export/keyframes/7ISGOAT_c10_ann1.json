@@ -1,0 +1,30 @@
+{
+  "task": "7ISGOAT_c10",
+  "annotator": "ann1",
+  "size": 20,
+  "note": "Round 1, guideline v0. drivable ve ca phan mat duong bi xe che (amodal) va bat occluded. Box den tin hieu gom ca o dem nguoc. Cot den ben trai: 1 box cho ca cum.",
+  "tracks": [
+    {"label": "drivable", "type": "polygon", "occluded": true, "attrs": {"surface": "asphalt"},
+     "kf": {
+       "0":  [[0,560],[0,520],[380,480],[560,470],[760,470],[1280,560],[1280,720],[0,720]],
+       "9":  [[0,620],[0,600],[420,470],[560,470],[800,470],[1280,600],[1280,720],[0,720]],
+       "19": [[100,620],[120,520],[350,500],[560,460],[800,460],[1280,700],[1280,720],[100,720]]
+     }},
+    {"label": "lane", "type": "polyline", "occluded": true, "attrs": {"color": "white", "style": "dashed"},
+     "kf": {
+       "0":  [[470,720],[505,640],[545,560]],
+       "9":  [[500,720],[530,640],[562,560]],
+       "19": [[540,610],[560,560],[580,520]]
+     }},
+    {"label": "traffic_light", "type": "box", "attrs": {"color": "green"},
+     "kf": {"0": [[803,306],[848,324]], "9": [[833,291],[878,307]], "19": [[840,266],[912,285]]}},
+    {"label": "traffic_light", "type": "box", "attrs": {"color": "green"},
+     "kf": {"0": [[873,306],[928,324]], "9": [[908,291],[968,307]], "19": [[952,266],[1022,285]]}},
+    {"label": "traffic_light", "type": "box", "attrs": {"color": "green"},
+     "kf": {"0": [[410,374],[430,416]], "9": [[396,370],[413,412]], "19": [[372,363],[390,390]]}},
+    {"label": "traffic_light", "type": "box", "attrs": {"color": "green"},
+     "kf": {"7": [[48,276],[72,350]], "11": [[10,268],[36,344]]}},
+    {"label": "traffic_sign", "type": "box", "attrs": {"group": "cam"},
+     "kf": {"0": [[539,327],[556,344]], "9": [[531,317],[549,335]], "19": [[520,305],[540,325]]}}
+  ]
+}
